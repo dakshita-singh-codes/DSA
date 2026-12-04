@@ -65,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/dakshita-singh-codes/DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/dakshita-singh-codes/DSA/tree/main/0009-palindrome-number/) | Easy |
+| [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
 | [0486-predict-the-winner](https://github.com/dakshita-singh-codes/DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/dakshita-singh-codes/DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0877-stone-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0877-stone-game/) | Medium |
@@ -135,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
 | [0486-predict-the-winner](https://github.com/dakshita-singh-codes/DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0877-stone-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0877-stone-game/) | Medium |
 | [1140-stone-game-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/1140-stone-game-ii/) | Medium |
@@ -143,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
 | [1140-stone-game-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/dakshita-singh-codes/DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/dakshita-singh-codes/DSA/tree/main/1510-stone-game-iv/) | Hard |
@@ -189,6 +192,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
 | [1510-stone-game-iv](https://github.com/dakshita-singh-codes/DSA/tree/main/1510-stone-game-iv/) | Hard |
 ## Sprague–Grundy Theorem
 | Problem Name | Difficulty |
@@ -218,4 +222,12 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
