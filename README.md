@@ -157,6 +157,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [3310-remove-methods-from-project](https://github.com/dakshita-singh-codes/DSA/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -206,9 +207,15 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0110-balanced-binary-tree/) | Easy |
+| [0543-diameter-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0543-diameter-of-binary-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
