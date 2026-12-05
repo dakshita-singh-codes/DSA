@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [1260-shift-2d-grid](https://github.com/dakshita-singh-codes/DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/dakshita-singh-codes/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dakshita-singh-codes/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -44,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3501-maximize-active-section-with-trade-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dakshita-singh-codes/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -251,4 +253,8 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/dakshita-singh-codes/DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0700-search-in-a-binary-search-tree](https://github.com/dakshita-singh-codes/DSA/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dakshita-singh-codes/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
