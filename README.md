@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1920-build-array-from-permutation](https://github.com/dakshita-singh-codes/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/dakshita-singh-codes/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/dakshita-singh-codes/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2256-minimum-average-difference](https://github.com/dakshita-singh-codes/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/dakshita-singh-codes/DSA/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/dakshita-singh-codes/DSA/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
@@ -205,6 +206,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1140-stone-game-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/1140-stone-game-ii/) | Medium |
+| [2256-minimum-average-difference](https://github.com/dakshita-singh-codes/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
