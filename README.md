@@ -19,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2097-valid-arrangement-of-pairs](https://github.com/dakshita-singh-codes/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/dakshita-singh-codes/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/dakshita-singh-codes/DSA/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/dakshita-singh-codes/DSA/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/dakshita-singh-codes/DSA/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
@@ -35,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [1260-shift-2d-grid](https://github.com/dakshita-singh-codes/DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/dakshita-singh-codes/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dakshita-singh-codes/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -114,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/dakshita-singh-codes/DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/dakshita-singh-codes/DSA/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/dakshita-singh-codes/DSA/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
