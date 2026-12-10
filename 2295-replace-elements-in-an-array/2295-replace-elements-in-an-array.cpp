@@ -7,7 +7,7 @@ public:
             pos[nums[i]] = i;
         }
 
-        for (const auto& op : operations) {
+        for (auto &op : operations) {
             int x = op[0], y = op[1];
             int index = pos[x];
             nums[index] = y;
