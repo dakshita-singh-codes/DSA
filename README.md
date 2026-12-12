@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3513-number-of-unique-xor-triplets-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3731-find-missing-elements](https://github.com/dakshita-singh-codes/DSA/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3536-maximum-product-of-two-digits](https://github.com/dakshita-singh-codes/DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -103,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3536-maximum-product-of-two-digits](https://github.com/dakshita-singh-codes/DSA/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3731-find-missing-elements](https://github.com/dakshita-singh-codes/DSA/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,6 +136,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/dakshita-singh-codes/DSA/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
