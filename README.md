@@ -43,6 +43,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0344-reverse-string/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/dakshita-singh-codes/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dakshita-singh-codes/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/dakshita-singh-codes/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
