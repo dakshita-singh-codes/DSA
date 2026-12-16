@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/dakshita-singh-codes/DSA/tree/main/0258-add-digits/) | Easy |
 | [1260-shift-2d-grid](https://github.com/dakshita-singh-codes/DSA/tree/main/1260-shift-2d-grid/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/dakshita-singh-codes/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -83,6 +84,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0007-reverse-integer](https://github.com/dakshita-singh-codes/DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/dakshita-singh-codes/DSA/tree/main/0009-palindrome-number/) | Easy |
 | [0070-climbing-stairs](https://github.com/dakshita-singh-codes/DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0258-add-digits](https://github.com/dakshita-singh-codes/DSA/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/dakshita-singh-codes/DSA/tree/main/0263-ugly-number/) | Easy |
 | [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
 | [0486-predict-the-winner](https://github.com/dakshita-singh-codes/DSA/tree/main/0486-predict-the-winner/) | Medium |
@@ -220,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0258-add-digits](https://github.com/dakshita-singh-codes/DSA/tree/main/0258-add-digits/) | Easy |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
