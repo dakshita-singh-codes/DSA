@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0344-reverse-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0344-reverse-string/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/dakshita-singh-codes/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dakshita-singh-codes/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/dakshita-singh-codes/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
@@ -121,11 +122,13 @@ Collection of LeetCode questions to ace the coding interview!
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/dakshita-singh-codes/DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -308,4 +311,8 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/dakshita-singh-codes/DSA/tree/main/0070-climbing-stairs/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
