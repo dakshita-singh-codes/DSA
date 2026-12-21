@@ -56,6 +56,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/dakshita-singh-codes/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/dakshita-singh-codes/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dakshita-singh-codes/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dakshita-singh-codes/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/dakshita-singh-codes/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -165,6 +166,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1140-stone-game-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [1406-stone-game-iii](https://github.com/dakshita-singh-codes/DSA/tree/main/1406-stone-game-iii/) | Hard |
 | [1510-stone-game-iv](https://github.com/dakshita-singh-codes/DSA/tree/main/1510-stone-game-iv/) | Hard |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dakshita-singh-codes/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dakshita-singh-codes/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/dakshita-singh-codes/DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/dakshita-singh-codes/DSA/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
