@@ -96,6 +96,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0258-add-digits](https://github.com/dakshita-singh-codes/DSA/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/dakshita-singh-codes/DSA/tree/main/0263-ugly-number/) | Easy |
 | [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/dakshita-singh-codes/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [0486-predict-the-winner](https://github.com/dakshita-singh-codes/DSA/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/dakshita-singh-codes/DSA/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0877-stone-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0877-stone-game/) | Medium |
@@ -301,6 +302,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/dakshita-singh-codes/DSA/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/dakshita-singh-codes/DSA/tree/main/0319-bulb-switcher/) | Medium |
 ## Impartial Game
 | Problem Name | Difficulty |
 | ------- | ------- |
