@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/dakshita-singh-codes/DSA/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/dakshita-singh-codes/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/dakshita-singh-codes/DSA/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dakshita-singh-codes/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -268,6 +269,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1140-stone-game-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/1140-stone-game-ii/) | Medium |
 | [2256-minimum-average-difference](https://github.com/dakshita-singh-codes/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/dakshita-singh-codes/DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/dakshita-singh-codes/DSA/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
