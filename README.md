@@ -31,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3501-maximize-active-section-with-trade-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3731-find-missing-elements](https://github.com/dakshita-singh-codes/DSA/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/dakshita-singh-codes/DSA/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -124,6 +125,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0672-bulb-switcher-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3514-number-of-unique-xor-triplets-ii/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -190,6 +192,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2262-total-appeal-of-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/dakshita-singh-codes/DSA/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/dakshita-singh-codes/DSA/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/dakshita-singh-codes/DSA/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -246,6 +249,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/dakshita-singh-codes/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/dakshita-singh-codes/DSA/tree/main/3310-remove-methods-from-project/) | Medium |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -366,4 +370,12 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/dakshita-singh-codes/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
