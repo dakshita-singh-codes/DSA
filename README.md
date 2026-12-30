@@ -18,6 +18,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1920-build-array-from-permutation](https://github.com/dakshita-singh-codes/DSA/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/dakshita-singh-codes/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/dakshita-singh-codes/DSA/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/dakshita-singh-codes/DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/dakshita-singh-codes/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/dakshita-singh-codes/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -61,6 +62,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/dakshita-singh-codes/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/dakshita-singh-codes/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/dakshita-singh-codes/DSA/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/dakshita-singh-codes/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/dakshita-singh-codes/DSA/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
@@ -147,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dakshita-singh-codes/DSA/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/dakshita-singh-codes/DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -155,6 +158,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/dakshita-singh-codes/DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/dakshita-singh-codes/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/dakshita-singh-codes/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/dakshita-singh-codes/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
