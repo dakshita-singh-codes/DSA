@@ -251,6 +251,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/dakshita-singh-codes/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/dakshita-singh-codes/DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3310-remove-methods-from-project](https://github.com/dakshita-singh-codes/DSA/tree/main/3310-remove-methods-from-project/) | Medium |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
