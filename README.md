@@ -89,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0162-find-peak-element](https://github.com/dakshita-singh-codes/DSA/tree/main/0162-find-peak-element/) | Medium |
+| [0278-first-bad-version](https://github.com/dakshita-singh-codes/DSA/tree/main/0278-first-bad-version/) | Easy |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/dakshita-singh-codes/DSA/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
@@ -383,4 +384,8 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/dakshita-singh-codes/DSA/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/dakshita-singh-codes/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
